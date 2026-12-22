@@ -48,7 +48,7 @@ div.ph.wide{height:clamp(160px,16vw,260px)}
 .links{display:flex;gap:14px;justify-content:flex-end;margin:-6px 4px 10px}
 .pick{font-size:12px;color:var(--mute);cursor:pointer;text-decoration:underline}
 .pick input{position:absolute;opacity:0;width:1px;height:1px}.pick:focus-within{outline:2px solid var(--blue)}
-#bannerArt{object-position:50% 30%}
+#bannerArt,#bannerImg{object-position:50% 30%}
 @media(max-width:700px){.hero{height:330px}.clock{top:14px;right:14px;transform:none}.clock svg{width:80px;height:80px}.title{left:18px;bottom:16px}}
 </style>
 <header class="hero">
@@ -330,6 +330,7 @@ try{localStorage.setItem("img-"+k,url)}catch(e){$("status").textContent="La imag
 r.readAsDataURL(f);
 };
 });
+[["banner","portada.jpg"],["art","totoro-alto.jpg"],["foot","casas.jpg"]].forEach(([k,f])=>{if(!$(k+"Img").hidden)return;const im=new Image();im.onload=()=>{if($(k+"Img").hidden)showImg(k,f)};im.src=f});
 window.addEventListener("resize",lineChart);
 calendar();tick();setInterval(tick,1000);load();
 </script>
