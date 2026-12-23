@@ -347,7 +347,7 @@ try{localStorage.setItem("img-"+k,url)}catch(e){$("status").textContent="La imag
 r.readAsDataURL(f);
 };
 });
-[["banner","portada.jpg"],["art","totoro-alto.jpg"],["foot","casas.jpg"]].forEach(([k,f])=>{if(!$(k+"Img").hidden)return;const im=new Image();im.onload=()=>{if($(k+"Img").hidden)showImg(k,f)};im.src=f});
+[["banner","portada.jpg"],["art","toroto.webp"],["foot","abajo.webp"]].forEach(([k,f])=>{if(!$(k+"Img").hidden)return;const im=new Image();im.onload=()=>{if($(k+"Img").hidden)showImg(k,f)};im.src=f});
 window.addEventListener("resize",lineChart);
 calendar();tick();setInterval(tick,1000);load();
 </script>
